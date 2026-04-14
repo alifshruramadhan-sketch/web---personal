@@ -1,0 +1,59 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    max-width: 1024px;
+    background-color: bisque;
+    margin: 0 auto;
+}
+
+.header {
+    height: 80px;
+    background-color: brown;
+}
+
+.main {
+    height: 600px;
+    background-color: azure;
+    display: flex;
+
+}
+
+.article {
+    width: 800px;
+    background-color: rgb(237, 1, 95);
+    margin-right: 10px;
+
+}
+
+.A {
+    height: 300px;
+    background-color: aliceblue;
+    padding: 10px;
+    display: flex;
+}
+
+.a1 {
+    width: 280px;
+    background-color: brown;
+    margin-right: 10px;
+}
+
+.a2 {
+    width: 490px;
+    background-color: navajowhite;
+    
+}
+
+
+.aside {
+    width: 214px;
+    background-color: blueviolet;
+}
+
+.footer {
+    background-color: m;
+    height: 50px;
+}

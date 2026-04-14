@@ -1,0 +1,51 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: whitesmoke;
+}
+ 
+.container-luar {
+  width: 350px;
+  padding: 20px;
+  border: 3px solid black;
+  border-radius: 10px;
+  background-color: rgb(191, 25, 25);
+ 
+  box-shadow: 0 0 10px rgba(0,0,0,0,2);
+}
+ 
+.container-dalam {
+  padding: 15px;
+  border: 2px solid gray;
+  border-radius: 8px;
+ 
+  margin: 10px;
+}
+ 
+.container-gambar {
+  height: 150px;
+  border: 2px solid rgb(17, 17, 42);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+ 
+.btn-save {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ 
+.btn-save:hover {
+  background-color: darkgreen;
+}
+ 
+ 
